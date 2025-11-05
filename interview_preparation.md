@@ -430,9 +430,13 @@ Plan assumes ~2–3 hrs/day (you can scale pace as needed).
 ## 🎯 **Outcome After 6 Weeks**
 
 ✅ Ready for backend + systems interviews
+
 ✅ Portfolio of 3 working projects on GitHub
+
 ✅ Familiar with Flask, SQLAlchemy, JWT, Docker, System Design
+
 ✅ Confident in C/C++/Python fundamentals and problem-solving
+
 ✅ Resume and story ready for Singapore tech re-entry
 
 ---
